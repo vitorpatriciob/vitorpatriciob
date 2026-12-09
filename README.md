@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner-vitor-patricio.svg" width="100%" alt="Vitor Patrício — Dados, Business Intelligence e Análise de Negócios de TI">
+  <img src="assets/profile-banner-vitorpatricio.svg" width="100%" alt="Vitor Patricio — Dados, Business Intelligence e Análise de Negócios de TI">
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@
 
 ## Sobre mim
 
-Sou **Vitor Patrício**, desenvolvedor júnior e estudante de **Ciência da Computação no CEUB**, com foco de carreira em **Dados, Business Intelligence e Análise de Negócios de TI**.
+Sou **Vitor Patricio**, desenvolvedor júnior e estudante de **Ciência da Computação no CEUB**, com foco de carreira em **Dados, Business Intelligence e Análise de Negócios de TI**.
 
 Tenho domínio de **Python, SQL, JavaScript, HTML e CSS**. Nos meus projetos acadêmicos, essa base aparece em análise exploratória, classificação de dados e interfaces conectadas a APIs.
 
@@ -105,10 +105,10 @@ Meu direcionamento profissional conecta três áreas:
 
 <p align="center">
   <a href="https://github.com/vitorpatriciob">
-    <img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=vitorpatriciob&show_icons=true&theme=transparent" alt="Estatísticas de atividade de Vitor Patrício no GitHub">
+    <img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=vitorpatriciob&show_icons=true&theme=transparent" alt="Estatísticas de atividade de Vitor Patricio no GitHub">
   </a>
   <a href="https://github.com/vitorpatriciob?tab=repositories">
-    <img height="180" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=vitorpatriciob&layout=compact&theme=transparent" alt="Linguagens mais utilizadas nos repositórios de Vitor Patrício">
+    <img height="180" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=vitorpatriciob&layout=compact&theme=transparent" alt="Linguagens mais utilizadas nos repositórios de Vitor Patricio">
   </a>
 </p>
 

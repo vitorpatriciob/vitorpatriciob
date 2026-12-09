@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-<title id="title">Vitor Patrício — Dados e Negócios de TI</title>
+<title id="title">Vitor Patricio — Dados e Negócios de TI</title>
 <desc id="desc">Desenvolvedor Júnior. Ciência da Computação. Foco em Dados, Business Intelligence e Análise de Negócios de TI.</desc>
 <defs>
   <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#090f1c"/><stop offset="1" stop-color="#132c45"/></linearGradient>
@@ -11,7 +11,7 @@
 <rect x="1" y="1" width="1198" height="358" rx="20" fill="none" stroke="#294359"/>
 <rect x="54" y="48" width="38" height="4" rx="2" fill="url(#accent)"/>
 <text x="106" y="55" font-family="Segoe UI,Arial,sans-serif" font-size="13" letter-spacing="3" fill="#67e8f9">DADOS · BUSINESS INTELLIGENCE · NEGÓCIOS</text>
-<text x="50" y="142" font-family="Segoe UI,Arial,sans-serif" font-size="68" font-weight="700" letter-spacing="-2" fill="#f8fafc">Vitor Patrício</text>
+<text x="50" y="142" font-family="Segoe UI,Arial,sans-serif" font-size="68" font-weight="700" letter-spacing="-2" fill="#f8fafc">Vitor Patricio</text>
 <text x="54" y="184" font-family="Segoe UI,Arial,sans-serif" font-size="22" fill="#cbd5e1">Tecnologia com visão analítica e de negócio.</text>
 <text x="54" y="224" font-family="Segoe UI,Arial,sans-serif" font-size="16" fill="#94a3b8">Desenvolvedor Júnior · Ciência da Computação</text>
 <g font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="600" letter-spacing="1" fill="#cbd5e1">

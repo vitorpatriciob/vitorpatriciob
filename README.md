@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.svg?v=vitor-patricio" width="100%" alt="Vitor Patrício — Dados, Business Intelligence e Análise de Negócios de TI">
+  <img src="assets/profile-banner-vitor-patricio.svg" width="100%" alt="Vitor Patrício — Dados, Business Intelligence e Análise de Negócios de TI">
 </p>
 
 <p align="center">

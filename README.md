@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" width="100%" alt="Vitor Borges — Dados, Business Intelligence e Análise de Negócios de TI">
+  <img src="assets/profile-banner.svg" width="100%" alt="Vitor Patrício — Dados, Business Intelligence e Análise de Negócios de TI">
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/vitorborges10/"><img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge" alt="LinkedIn"></a>
   <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=vitor.apborges%40gmail.com"><img src="https://img.shields.io/badge/Gmail-0F766E?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Escrever para Vitor no Gmail"></a>
-  <a href="https://github.com/vitorborges10?tab=repositories"><img src="https://img.shields.io/badge/Portfólio-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="Explorar repositórios"></a>
+  <a href="https://github.com/vitorpatriciob?tab=repositories"><img src="https://img.shields.io/badge/Portfólio-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="Explorar repositórios"></a>
 </p>
 
 <p align="center"><a href="mailto:vitor.apborges@gmail.com">vitor.apborges@gmail.com</a></p>
@@ -27,7 +27,7 @@
 
 ## Sobre mim
 
-Sou **Vitor Borges**, desenvolvedor júnior e estudante de **Ciência da Computação no CEUB**, com foco de carreira em **Dados, Business Intelligence e Análise de Negócios de TI**.
+Sou **Vitor Patrício**, desenvolvedor júnior e estudante de **Ciência da Computação no CEUB**, com foco de carreira em **Dados, Business Intelligence e Análise de Negócios de TI**.
 
 Tenho domínio de **Python, SQL, JavaScript, HTML e CSS**. Nos meus projetos acadêmicos, essa base aparece em análise exploratória, classificação de dados e interfaces conectadas a APIs.
 
@@ -52,7 +52,7 @@ Meu interesse está em entender necessidades de negócio, organizar informaçõe
 
 ### Ferramentas para Análise e Visualização de Dados
 
-Bibliotecas aplicadas no meu [projeto de classificação com KNN](https://github.com/vitorborges10/Knn_implementacao_1):
+Bibliotecas aplicadas no meu [projeto de classificação com KNN](https://github.com/vitorpatriciob/Knn_implementacao_1):
 
 <p>
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas">
@@ -73,7 +73,7 @@ Projeto acadêmico de classificação de espécies do conjunto **Iris** a partir
 
 `Python` `Pandas` `Seaborn` `Matplotlib` `scikit-learn`
 
-**[Explorar código →](https://github.com/vitorborges10/Knn_implementacao_1)**
+**[Explorar código →](https://github.com/vitorpatriciob/Knn_implementacao_1)**
 
 ---
 
@@ -87,10 +87,10 @@ Projeto integrador desenvolvido **em equipe**, inspirado no Spotify Wrapped. A a
 
 `JavaScript` `React` `HTML` `CSS` `Spotify Web API`
 
-**[Explorar projeto e capturas de tela →](https://github.com/vitorborges10/spotify-wrapped)**
+**[Explorar projeto e capturas de tela →](https://github.com/vitorpatriciob/spotify-wrapped)**
 
 <p>
-  <a href="https://github.com/vitorborges10?tab=repositories"><img src="https://img.shields.io/badge/Ver_todos_os_repositórios-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Ver todos os repositórios"></a>
+  <a href="https://github.com/vitorpatriciob?tab=repositories"><img src="https://img.shields.io/badge/Ver_todos_os_repositórios-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Ver todos os repositórios"></a>
 </p>
 
 ## Dados & Negócios
@@ -104,11 +104,11 @@ Meu direcionamento profissional conecta três áreas:
 ## Atividade no GitHub
 
 <p align="center">
-  <a href="https://github.com/vitorborges10">
-    <img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=vitorborges10&show_icons=true&theme=transparent" alt="Estatísticas de atividade de Vitor Borges no GitHub">
+  <a href="https://github.com/vitorpatriciob">
+    <img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=vitorpatriciob&show_icons=true&theme=transparent" alt="Estatísticas de atividade de Vitor Patrício no GitHub">
   </a>
-  <a href="https://github.com/vitorborges10?tab=repositories">
-    <img height="180" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=vitorborges10&layout=compact&theme=transparent" alt="Linguagens mais utilizadas nos repositórios de Vitor Borges">
+  <a href="https://github.com/vitorpatriciob?tab=repositories">
+    <img height="180" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=vitorpatriciob&layout=compact&theme=transparent" alt="Linguagens mais utilizadas nos repositórios de Vitor Patrício">
   </a>
 </p>
 
